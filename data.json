@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:14:09.718Z",
+  "updatedAt": "2026-11-29T08:13:06.414Z",
   "hall": [
     {
       "id": "UgyGRx-rewxQAVHdbHN4AaABAg",
@@ -83,6 +83,17 @@
     }
   ],
   "lines": [
+    {
+      "date": "2026-11-29",
+      "saying": "We sat in silence, and it felt like...",
+      "postedAt": "2026-11-29T08:13:03.996Z",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/8UFS2oJqFWU",
+        "instagram": "https://www.instagram.com/reel/DgUX1vcpo7y/"
+      },
+      "total": 0,
+      "top": []
+    },
     {
       "date": "2026-11-28",
       "saying": "We stopped saying I love you and started...",
