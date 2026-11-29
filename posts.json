@@ -583,7 +583,23 @@
     "postedAt": "2026-11-27T08:13:44.882Z",
     "youtubeId": "Yz4xvLgBk_M",
     "instagramId": "17913755430594338",
-    "instagramPermalink": "https://www.instagram.com/reel/DgPOVNntkEZ/"
+    "instagramPermalink": "https://www.instagram.com/reel/DgPOVNntkEZ/",
+    "stats": {
+      "instagram": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "saves": 0,
+        "shares": 0
+      },
+      "youtube": {
+        "views": 951,
+        "likes": 13,
+        "comments": 0
+      },
+      "fetchedAt": "2026-11-29T08:14:25.763Z",
+      "score": 0.013641133263378805
+    }
   },
   {
     "date": "2026-11-28",
