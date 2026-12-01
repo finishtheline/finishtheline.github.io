@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:14:10.157Z",
+  "updatedAt": "2026-12-01T08:12:39.443Z",
   "hall": [
     {
       "id": "UgyGRx-rewxQAVHdbHN4AaABAg",
@@ -16,6 +16,14 @@
       "likes": 2,
       "platform": "youtube",
       "saying": "If I could tell my younger self one thing..."
+    },
+    {
+      "id": "Ugz6DCyvUAjL23jJ3Tp4AaABAg",
+      "user": "@nuwanda1444",
+      "text": "we won the battle against mortality",
+      "likes": 1,
+      "platform": "youtube",
+      "saying": "We sat in silence, and it felt like..."
     },
     {
       "id": "UgwsPaP35yfyqIA1aH94AaABAg",
@@ -108,7 +116,7 @@
           "id": "Ugz6DCyvUAjL23jJ3Tp4AaABAg",
           "user": "@nuwanda1444",
           "text": "we won the battle against mortality",
-          "likes": 0,
+          "likes": 1,
           "platform": "youtube"
         }
       ]
