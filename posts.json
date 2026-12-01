@@ -608,7 +608,18 @@
     "postedAt": "2026-11-28T08:13:16.979Z",
     "youtubeId": "K1rsD1p7Z8U",
     "instagramId": "18132819382863848",
-    "instagramPermalink": "https://www.instagram.com/reel/DgRzE5_z0U9/"
+    "instagramPermalink": "https://www.instagram.com/reel/DgRzE5_z0U9/",
+    "stats": {
+      "instagram": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "saves": 0,
+        "shares": 0
+      },
+      "fetchedAt": "2026-12-01T08:12:45.839Z",
+      "score": 0
+    }
   },
   {
     "date": "2026-11-29",
