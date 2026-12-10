@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:12:37.952Z",
+  "updatedAt": "2026-12-10T08:12:31.547Z",
   "hall": [
     {
       "id": "UgyGRx-rewxQAVHdbHN4AaABAg",
@@ -27,24 +27,24 @@
     },
     {
       "id": "UgwsPaP35yfyqIA1aH94AaABAg",
-      "user": "@ENVYY_DOLL_YT",
+      "user": "@NØV4_DOLL_YT",
       "text": "it did.",
       "likes": 1,
       "platform": "youtube",
       "saying": "I told myself it didn't matter, but..."
     },
     {
-      "id": "UgyxjQcf9EizTN02igt4AaABAg",
-      "user": "@AnonymousRN614",
-      "text": "Riding off into the sunset 💝",
+      "id": "UgwVYam4F2TubGhcVKJ4AaABAg",
+      "user": "@ramonblanco9231",
+      "text": "Chat were we going",
       "likes": 1,
       "platform": "youtube",
       "saying": "Nobody clapped when I finally..."
     },
     {
-      "id": "UgwVYam4F2TubGhcVKJ4AaABAg",
-      "user": "@ramonblanco9231",
-      "text": "Chat were we going",
+      "id": "UgyxjQcf9EizTN02igt4AaABAg",
+      "user": "@AnonymousRN614",
+      "text": "Riding off into the sunset 💝",
       "likes": 1,
       "platform": "youtube",
       "saying": "Nobody clapped when I finally..."
@@ -132,16 +132,16 @@
       "total": 2,
       "top": [
         {
-          "id": "Ugwzr-2LzjKfp9sHhYN4AaABAg",
-          "user": "@misalambasta",
-          "text": "I'm always with you 😌",
+          "id": "Ugy6KPtd6MFq3JJEMj54AaABAg",
+          "user": "@KATSEYE-b9e",
+          "text": "I say luv u 4 some reason I don't say the I",
           "likes": 0,
           "platform": "youtube"
         },
         {
-          "id": "Ugy6KPtd6MFq3JJEMj54AaABAg",
-          "user": "@KATSEYE-b9e",
-          "text": "I say luv u 4 some reason I don't say the I",
+          "id": "Ugwzr-2LzjKfp9sHhYN4AaABAg",
+          "user": "@misalambasta",
+          "text": "I'm always with you 😌",
           "likes": 0,
           "platform": "youtube"
         }
@@ -189,16 +189,9 @@
       "top": [
         {
           "id": "UgwsPaP35yfyqIA1aH94AaABAg",
-          "user": "@ENVYY_DOLL_YT",
+          "user": "@NØV4_DOLL_YT",
           "text": "it did.",
           "likes": 1,
-          "platform": "youtube"
-        },
-        {
-          "id": "UgyogQsxS1OxFD6YoPZ4AaABAg",
-          "user": "@moonkissed-s9j",
-          "text": "Unfortunately It did",
-          "likes": 0,
           "platform": "youtube"
         },
         {
@@ -207,6 +200,13 @@
           "text": "in the end, it was I that didn't matter.",
           "likes": 0,
           "platform": "instagram"
+        },
+        {
+          "id": "UgyogQsxS1OxFD6YoPZ4AaABAg",
+          "user": "@moonkissed-s9j",
+          "text": "Unfortunately It did",
+          "likes": 0,
+          "platform": "youtube"
         }
       ]
     },
@@ -311,16 +311,16 @@
       "total": 2,
       "top": [
         {
-          "id": "UgyxjQcf9EizTN02igt4AaABAg",
-          "user": "@AnonymousRN614",
-          "text": "Riding off into the sunset 💝",
+          "id": "UgwVYam4F2TubGhcVKJ4AaABAg",
+          "user": "@ramonblanco9231",
+          "text": "Chat were we going",
           "likes": 1,
           "platform": "youtube"
         },
         {
-          "id": "UgwVYam4F2TubGhcVKJ4AaABAg",
-          "user": "@ramonblanco9231",
-          "text": "Chat were we going",
+          "id": "UgyxjQcf9EizTN02igt4AaABAg",
+          "user": "@AnonymousRN614",
+          "text": "Riding off into the sunset 💝",
           "likes": 1,
           "platform": "youtube"
         }
